@@ -31,7 +31,7 @@
 **Subcommands:**  
 * `e!bot game [game]` - Sets the Game of the bot. Execute the command without args to clear the game.  
 * `e!bot optimize` - Runs a `System.gc()` and frees up the RAM usage.  
-* `e!bot status <[OnlineStatus](http://home.dv8tion.net:8080/job/JDA/javadoc/net/dv8tion/jda/core/OnlineStatus.html)>` - Sets the Online Status fo the bot.  
+* `e!bot status <`[`OnlineStatus`](http://home.dv8tion.net:8080/job/JDA/javadoc/net/dv8tion/jda/core/OnlineStatus.html)`>` - Sets the Online Status fo the bot.  
 * `e!bot updategame` - Updates the default game. `(Type <prefix>help | Version X.X.X | On X Guilds | X Users | X Channels)`  
 
 ### e!eval
