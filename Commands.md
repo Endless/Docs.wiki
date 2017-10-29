@@ -1,141 +1,25 @@
 ## Bot
-
+***
 ### e!about
-**Help:** Info about the bot
+**Description:** Info about the bot.
 
 ### e!donate
-**Help:** Info about donations
+**Description:** Info about donations.
 
 ### e!invite
-**Help:** Shows the bot invite
+**Description:** Shows the bot invite.
 
 ### e!ping
-**Help:** Pong!
+**Description:** Pong!
 
 ### e!stats
-**Help:** Shows the stats of the bot
+**Description:** Shows the stats of the bot.
 
 ## Bot Administrator
-
+***
 ## e!bash
-**Arguments:** <command>.
-**Help:** Executes a bash commmand.
+**Description:** Executes a bash commmand.
 
 ### e!bot
-**Help:** Info about the bot
-* **Subcommands:**
-  * 
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
-
-### e!about
-
-**Arguments:** *none*
-**Subcommands**: *none*
-**Help:** Info about the bot
+**Description:** Info about the bot
+**Subcommands:**
