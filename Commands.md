@@ -21,5 +21,5 @@
 **Description:** Executes a bash commmand.
 
 ## e!bot
-**Description:** Info about the bot.
+**Description:** Info about the bot.  
 **Subcommands:**
