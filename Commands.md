@@ -170,8 +170,7 @@
 **Description:** Search something on Google!  
 **Arguments:** [num] <query>
 
-
 ### e!translate
-**Description:** Translate something into another language. 
+**Description:** Translate something into another language.  
 **Arguments:** <target language> <text>  
 :warning: ***NOT WORKING CURRENTLY*** :warning: 
