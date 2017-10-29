@@ -12,4 +12,6 @@
 
 6. The instance is designed to be private, I won't give support on how shard it.*
 
+# IF YOU DON'T AGREE WITH ANY OF THE TERMS YOU **NEED** TO USE THE PUBLIC VERSION INSTEAD.
+
 Note: Terms marked with "*" means, if so, I won't give any support.
