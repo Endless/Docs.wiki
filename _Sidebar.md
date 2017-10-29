@@ -2,9 +2,6 @@
 
 [Home](https://github.com/ArtutoGamer/Endless/wiki)
 
-test
-test
-
 ### Self Hosting
 
 [Terms](https://github.com/ArtutoGamer/Endless/wiki/Self-Hosting-Terms)
