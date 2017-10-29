@@ -6,11 +6,13 @@ So... lets start!
 
 1-a. Cloning the repo and builiding the jar by yourself:
 
-Things you'll need:
+## Things you'll need:
 
 - Maven 
 - Time
 - Git installed
+
+## How to create the JAR:
 
 * First git clone this repository: `git clone https://github.com/ArtutoGamer/Endless.git`
 * Then, enter the folder called `Endless`
