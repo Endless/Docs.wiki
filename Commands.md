@@ -31,7 +31,7 @@
 **Subcommands:**  
 * `e!bot game [game]` - Sets the Game of the bot. Execute the command without args to clear the game.  
 * `e!bot optimize` - Runs a `System.gc()` and frees up the RAM usage.  
-* `e!bot status <[OnlineStatus]()>` - Sets the Online Status fo the bot.  
+* `e!bot status <[OnlineStatus](http://home.dv8tion.net:8080/job/JDA/javadoc/net/dv8tion/jda/core/OnlineStatus.html)>` - Sets the Online Status fo the bot.  
 * `e!bot updategame` - Updates the default game. `(Type <prefix>help | Version X.X.X | On X Guilds | X Users | X Channels)`  
 
 ### e!eval
@@ -72,7 +72,7 @@
 -`images: Clears messages with images.  
 -`<@user|ID>: Clears messages sent by the specified user.  
 -`"text": Clears messages with the text specified in quotes.  
--`\`regex `\`: Clears messages that match the specified regex.
+-\``\regex \``\: Clears messages that match the specified regex.
 
 ### e!kick
 **Description:** Kicks the specified user and sends a DM to the user with the reason. Also logs to the Modlog if enabled.  
@@ -108,7 +108,7 @@
 **Subcommands:**  
 * `e!config modlog <#channel|ID|name|NONE>` - Sets the Modlog for this Guild.  
 * `e!config serverlog <#channel|ID|name|NONE>` - Sets the Serverlog for this Guild.  
-* `e!config welcome <#channel|ID|name|NONE>` - Sets the Welcome channel, where the [configured message]() will be sent.
+* `e!config welcome <#channel|ID|name|NONE>` - Sets the Welcome channel, where the [configured message](https://github.com/ArtutoGamer/Endless/wiki/Commands#ewelcome) will be sent.
 
 ### e!discordbans
 **Description:** Checks if the specified user is registered on Discord Bans.    
