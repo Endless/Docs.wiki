@@ -173,4 +173,4 @@
 ### e!translate
 **Description:** Translate something into another language.  
 **Arguments:** <target language> <text>  
-:warning: ***NOT WORKING CURRENTLY*** :warning: 
+:warning: ***NOT WORKING CURRENTLY*** :warning:
