@@ -2,6 +2,8 @@
 
 [Home](https://github.com/ArtutoGamer/Endless/wiki)
 
+[Commands](https://github.com/ArtutoGamer/Endless/wiki/Commands)
+
 ### Self Hosting
 
 [Terms](https://github.com/ArtutoGamer/Endless/wiki/Self-Hosting-Terms)
