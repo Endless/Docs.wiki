@@ -20,6 +20,6 @@
 ## e!bash
 **Description:** Executes a bash commmand.
 
-### e!bot
+## e!bot
 **Description:** Info about the bot
 **Subcommands:**
