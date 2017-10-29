@@ -15,7 +15,7 @@
 ### e!stats
 **Description:** Shows the stats of the bot.
 
-## Bot Administrator
+# Bot Administrator
 ***
 ## e!bash
 **Description:** Executes a bash commmand.
