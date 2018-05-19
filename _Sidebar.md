@@ -1,5 +1,7 @@
 ### Endless
 
-[Home](https://github.com/ArtutoGamer/Endless/wiki)
+[Home](https://github.com/EndlessBot/Endless/wiki)
 
-[Commands](https://github.com/ArtutoGamer/Endless/wiki/Commands)
+[Commands](https://github.com/EndlessBot/Endless/wiki/Commands)
+
+[Variables for messages](https://github.com/EndlessBot/Endless/wiki/Variables)
