@@ -2,58 +2,53 @@
 <\> Required [] Optional
 
 ## Bot
-***
+
 ### e!about
-**Description:** Info about the bot.
+**Description:** Info about the bot
 
 ### e!donate
-**Description:** Info about donations.
+**Description:** Info about donations
 
 ### e!invite
-**Description:** Shows the bot invite.
+**Description:** Shows the bot invite
 
 ### e!ping
 **Description:** Pong!
 
-### e!stats
-**Description:** Shows the stats of the bot.
+## Fun
 
-## Bot Administrator
-***
-### e!bash
-**Description:** Executes a bash commmand.  
-**Permission:** `BOT_OWNER`  
-**Arguments:** <command\>
+### e!cat
+**Description:** Displays a cute kitty.
 
-### e!bot
-**Description:** Controls the status, game, optimized the bot and other useful things.  
-**Permission:** `BOT_OWNER`  
-**Subcommands:**  
-* `e!bot game [game]` - Sets the Game of the bot. Execute the command without args to clear the game.  
-* `e!bot optimize` - Runs a `System.gc()` and frees up the RAM usage.  
-* `e!bot status <`[`OnlineStatus`](http://home.dv8tion.net:8080/job/JDA/javadoc/net/dv8tion/jda/core/OnlineStatus.html)`>` - Sets the Online Status fo the bot.  
-* `e!bot updategame` - Updates the default game. `(Type <prefix>help | Version X.X.X | On X Guilds | X Users | X Channels)`  
+### e!choose
+**Description:** Chooses between the given options.
 
-### e!eval
-**Description:** Executes Groovy code.  
-**Permission:** `BOT_OWNER`  
-**Arguments:** <code\>
+**Arguments:** `<option 1> <option 2> ...`
 
-### e!ignoreuser
-**Description:** Adds, removes or displays the list with ignored users.    
-**Permission:** `BOT_OWNER`
-**Subcommands:**  
-* `e!ignoreuser add <User ID>` - Adds a user ID to the blacklisted users list.  
-* `e!ignoreuser remove <User ID>` - Removes a user ID from the blacklisted users list.  
-* `e!ignoreuser list` - Displays blacklisted users.  
-* `e!ignoreuser check <User ID>` - Checks if a user ID is blacklisted.  
+### e!dog
+**Description:** Displays a cute pupper.
 
-### e!shutdown
-**Description:** Turns off the bot.  
-**Permission:** `BOT_OWNER`
+### e!giphy
+**Description:** Searches a gif on Giphy using the specified serarch terms.
+
+**Arguments:** `[keyword]`
+
+### e!profile
+**Description:** Displays or edits the profile of the specified user
+
+**Arguments:** `<user>`
+
+### e!say
+**Description:** Say something!
+
+**Arguments:** `<text>`
+
+### e!tag
+**Description:** Retrieves a tag with the specified name
+
+**Arguments:** `<name>`
 
 ## Moderation
-***
 
 ### e!ban
 **Description:** Bans the specified user and sends a DM to the user with the reason. Also logs to the Modlog if enabled.  
@@ -97,7 +92,7 @@
 ## Tools
 ***
 
-### e!avatar
+e!avatar
 **Description:** Displays the avatar of the specified user.    
 **Arguments:** <@user|ID|nickname|username\>
 
