@@ -27,3 +27,7 @@ Endless' purpose is to provide a full set of tools and utilities to server users
 > I am the owner of a 300+ member server which uses Endless for logging, moderation, and other functionality such as the starboard feature. Endless has been an invaluable bot because it combines all the features we need into one bot which works well, so we don't need to have a bunch of useless bots all doing different things.
 
 `RedBees#3366 (ID: 311289100441485312) - Owner of `[`Rare Gaming Dump`](https://invite.gg/raregamingdump)
+
+> We use Endless on our server for a bunch of different things. Our staff uses Endless to help them with moderation and our users love using starboard to save great quotes and messages. It even allows us to set up a role system where the users can manually choose what roles they want - it's very useful!
+
+`TheMrIron2#9747 (ID: 214470980402151424) - Owner of `[`IronBros`](https://discord.gg/GC4BAPX)
