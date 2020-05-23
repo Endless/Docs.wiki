@@ -6,16 +6,16 @@ Here you'll find information about Endless, its Commands, Configuration options,
 
 # Pages
 
-## [Home](https://github.com/EndlessBot/Endless/wiki)
+## [Home](https://github.com/EndlessBot/Docs/wiki)
 
-## [About Endless](https://github.com/EndlessBot/Endless/wiki/About-Endless)
+## [About Endless](https://github.com/EndlessBot/Docs/wiki/About-Endless)
 
-## [Commands](https://github.com/EndlessBot/Endless/wiki/Commands)
+## [Commands](https://github.com/EndlessBot/Docs/wiki/Commands)
 
-## [FAQ](https://github.com/EndlessBot/Endless/wiki/FAQ)
+## [FAQ](https://github.com/EndlessBot/Docs/wiki/FAQ)
 
-## [Logging ignoring](https://github.com/EndlessBot/Endless/wiki/Logging-ignoring)
+## [Logging ignoring](https://github.com/EndlessBot/Docs/wiki/Logging-ignoring)
 
-## [Troubleshooting](https://github.com/EndlessBot/Endless/wiki/Troubleshooting)
+## [Troubleshooting](https://github.com/EndlessBot/Docs/wiki/Troubleshooting)
 
-## [Variables for messages](https://github.com/EndlessBot/Endless/wiki/JagTag)
+## [Variables for messages](https://github.com/EndlessBot/Docs/wiki/JagTag)
