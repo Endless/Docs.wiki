@@ -1,26 +1,4 @@
-You now can make Endless ignore specific users or actions in the modlog or serverlog.
-
-## Modlog
-
-To ignore, for example a ban, you need to put in the modlog channel topic: `{-ex:ban}`, or, for manual bans `{-ex:manualban}`.
-
-The format is `{-ex:ACTIONHERE}`.
-You can replace `ACTIONHERE` with:
-
-- `ban`
-- `kick`
-- `manualban`
-- `manualkick`
-- `manualmute`
-- `manualunban`
-- `manualunmute`
-- `mute`
-- `softban`
-- `tempmute`
-- `unban`
-- `unmute`
-
-To ignore clears to be logged in the modlog, you can put `{-ex:clean}` in the topic **of the channel you do not want to log** and not in the modlog.
+You now can make Endless ignore specific users or actions in the serverlog.
 
 ## Serverlog
 
