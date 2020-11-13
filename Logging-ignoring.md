@@ -12,9 +12,10 @@ You can put `{-ex:TYPEHERE}` in the topic of the serverlog channel. Valid types 
 - `msgdelete`
 - `bulkdelete`
 - `avatarchange`
+- `namechange`
 - `voicejoin`
 - `voicemove`
-- `voiceleave`
+- `voiceleft`
 
 ### Channels
 
